@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T07:41:25Z",
+  "updated_at": "2026-12-11T19:46:05Z",
   "blueprints": {
-    "corecompl3x": 13,
+    "corecompl3x": 15,
     "fscorrupt": 11,
     "Kytte77": 6
   },
@@ -18,7 +18,7 @@
         "asset_name": "corecompl3x-d430a822.zip",
         "sha256": "f9d62d4d5825c422f290938c16d79ec28dcfef284e82f207ee0bdf24267fde06",
         "baseline": 0,
-        "last_release_count": 13
+        "last_release_count": 15
       },
       "fscorrupt": {
         "asset_id": 783782344,
