@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13T17:56:16Z",
+  "updated_at": "2026-12-14T05:45:09Z",
   "blueprints": {
     "corecompl3x": 15,
     "fscorrupt": 16,
@@ -9,7 +9,7 @@
   "dynamic_overlays": {
     "corecompl3x": 19,
     "fscorrupt": 37,
-    "Kytte77": 26
+    "Kytte77": 27
   },
   "_tracking": {
     "blueprints": {
@@ -55,7 +55,7 @@
         "asset_name": "kytte77-875bd1ee.zip",
         "sha256": "7215a7abf92586f21aff71f054eaa1f2fe3e1054fa95056f3a9117f30f537242",
         "baseline": 0,
-        "last_release_count": 26
+        "last_release_count": 27
       }
     }
   }
