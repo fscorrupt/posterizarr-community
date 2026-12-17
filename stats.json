@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T14:32:03Z",
+  "updated_at": "2026-12-17T09:59:56Z",
   "blueprints": {
-    "corecompl3x": 17,
+    "corecompl3x": 18,
     "fscorrupt": 17,
     "Kytte77": 8
   },
   "dynamic_overlays": {
     "corecompl3x": 20,
-    "fscorrupt": 37,
+    "fscorrupt": 39,
     "Kytte77": 29
   },
   "_tracking": {
@@ -18,7 +18,7 @@
         "asset_name": "corecompl3x-d430a822.zip",
         "sha256": "f9d62d4d5825c422f290938c16d79ec28dcfef284e82f207ee0bdf24267fde06",
         "baseline": 0,
-        "last_release_count": 17
+        "last_release_count": 18
       },
       "fscorrupt": {
         "asset_id": 783782344,
@@ -48,7 +48,7 @@
         "asset_name": "fscorrupt-8ba5e9ca.zip",
         "sha256": "6582140fed393506c308f204cc44e4eab8feb9b90b2812b7238b352f49d953c0",
         "baseline": 0,
-        "last_release_count": 37
+        "last_release_count": 39
       },
       "Kytte77": {
         "asset_id": 783782585,
