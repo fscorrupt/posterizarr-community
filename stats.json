@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T20:40:23Z",
+  "updated_at": "2026-12-26T10:13:19Z",
   "blueprints": {
     "corecompl3x": 20,
-    "fscorrupt": 17,
+    "fscorrupt": 18,
     "Kytte77": 10
   },
   "dynamic_overlays": {
@@ -25,7 +25,7 @@
         "asset_name": "fscorrupt-a14e54d2.zip",
         "sha256": "8363bf51864f89f586878bcb4c1b6780f4328a1848c30f31972e3255ba3532d9",
         "baseline": 0,
-        "last_release_count": 17
+        "last_release_count": 18
       },
       "Kytte77": {
         "asset_id": 783782381,
