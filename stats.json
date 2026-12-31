@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-31T11:11:44Z",
+  "updated_at": "2026-12-31T21:27:04Z",
   "blueprints": {
-    "corecompl3x": 23,
+    "corecompl3x": 25,
     "fscorrupt": 23,
     "Kytte77": 14
   },
   "dynamic_overlays": {
-    "corecompl3x": 26,
-    "fscorrupt": 49,
-    "Kytte77": 44
+    "corecompl3x": 28,
+    "fscorrupt": 51,
+    "Kytte77": 47
   },
   "_tracking": {
     "blueprints": {
@@ -18,7 +18,7 @@
         "asset_name": "corecompl3x-d430a822.zip",
         "sha256": "f9d62d4d5825c422f290938c16d79ec28dcfef284e82f207ee0bdf24267fde06",
         "baseline": 0,
-        "last_release_count": 23
+        "last_release_count": 25
       },
       "fscorrupt": {
         "asset_id": 783782344,
@@ -41,21 +41,21 @@
         "asset_name": "corecompl3x-c4043e26.zip",
         "sha256": "a0f421590f70081c247e4aa46b4cea5e4ab7c1f83b84e73e300913ed166da6d3",
         "baseline": 0,
-        "last_release_count": 26
+        "last_release_count": 28
       },
       "fscorrupt": {
         "asset_id": 783782529,
         "asset_name": "fscorrupt-8ba5e9ca.zip",
         "sha256": "6582140fed393506c308f204cc44e4eab8feb9b90b2812b7238b352f49d953c0",
         "baseline": 0,
-        "last_release_count": 49
+        "last_release_count": 51
       },
       "Kytte77": {
         "asset_id": 783782585,
         "asset_name": "kytte77-875bd1ee.zip",
         "sha256": "7215a7abf92586f21aff71f054eaa1f2fe3e1054fa95056f3a9117f30f537242",
         "baseline": 0,
-        "last_release_count": 44
+        "last_release_count": 47
       }
     }
   }
